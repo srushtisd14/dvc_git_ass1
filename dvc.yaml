@@ -1,0 +1,8 @@
+stages:
+  read_csv:
+    cmd: python read1.py
+    deps:
+    - data.csv
+    - read1.py
+    outs:
+    - output.txt
